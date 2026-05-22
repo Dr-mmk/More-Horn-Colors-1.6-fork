@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
 
-    <name>More Horn Colors</name>
+    <name>More Horn Colors - forked - 1.6</name>
     <author>Hex</author>
-    <packageId>Hex.MoreHornColors</packageId>
+	<author>Dr.mmkmkk</author>
+    <packageId>Hex.Dr.mmkmkk.MoreHornColors.fork</packageId>
     <supportedVersions>
         <li>1.4</li>
 		<li>1.6</li>
@@ -12,7 +13,8 @@
         <li>ludeon.rimworld.biotech</li>
     </loadAfter>
     <description>
-        Adds more horn colors and a bit of spice to them, feel free to fork and change, the code can be found at: https://github.com/GreenHexagon21/More-Horn-Colors 
-    </description>
+		Adds more horn colors and a bit of spice to them, feel free to fork and change, the code can be found at: https://github.com/GreenHexagon21/More-Horn-Colors \n
+		(above is the original description, i forked it for 1.6:https://github.com/Dr-mmk/More-Horn-Colors-1.6-fork)
+	</description>
 
 </ModMetaData>
